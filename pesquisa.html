@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisa | PAVIC</title>
+  <meta name="description" content="Os 17 projetos em andamento do PAVIC em saúde, agro, visão computacional e tecnologia aplicada.">
+  <meta name="theme-color" content="#03484a">
+  <link rel="icon" type="image/svg+xml" href="assets/pavic-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="header-bar">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PAVIC — página inicial">
+      <img src="assets/pavic-icon.svg" alt="" width="28" height="28">
+      <span>PAVIC</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menu
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="equipe.html">Equipe</a>
+      <a href="pesquisa.html" aria-current="page">Pesquisa</a>
+      <a href="inovacao.html">Inovação</a>
+      <a href="laboratorio.html">Laboratório</a>
+      <a class="nav-cta" href="laboratorio.html#agendamento">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="1.5"/><path d="M3 8.5h14M7 2.5v4M13 2.5v4"/></svg>
+        Agendamento
+      </a>
+    </nav>
+  </header>
+  </div>
+
+  <main id="conteudo">
+    <section class="page-hero page-hero-pixels" aria-labelledby="page-title">
+      <canvas class="hero-pixels" aria-hidden="true"></canvas>
+      <div class="container page-hero-inner">
+        <h1 id="page-title" class="page-title">Projetos de pesquisa</h1>
+        <p class="page-lead">Projetos de pesquisa e artigos desenvolvidos pelos membros do PAVIC, sob orientação dos professores orientadores do laboratório.</p>
+      </div>
+    </section>
+
+    <section id="saude" class="area" aria-labelledby="area-saude">
+      <div class="container area-grid">
+        <div class="area-side">
+          <span class="area-index">01</span>
+          <h2 id="area-saude" class="area-name">Saúde e diagnóstico</h2>
+          <p class="area-desc">Métodos computacionais de apoio ao diagnóstico a partir de imagens médicas e de microscopia: leishmaniose, tuberculose, câncer de mama, doenças gastrointestinais e patologias respiratórias.</p>
+          <p class="area-count"><strong>5</strong> projetos em andamento</p>
+        </div>
+        <ul class="proj-list reveal">
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">PathoVision <span class="proj-star">Destaque</span></span>
+                    <span class="proj-coord">Prof. Romuere Silva</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">PathoVision – Plataforma inteligente para diagnóstico automatizado de patologias por imagens microscópicas</p>
+                  <p>Plataforma que integra automação microscópica, visão computacional e inteligência artificial para detectar e classificar agentes patológicos em amostras biológicas. O trabalho envolve processamento digital de imagens, segmentação automática de estruturas celulares e classificação com redes neurais profundas. A aplicação inicial é o diagnóstico da leishmaniose visceral, com possibilidade de expansão para tuberculose, hanseníase e câncer do colo do útero.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI · Catalisa ICT (SEBRAE) · StartUFPI</dd></div><div><dt>Período</dt><dd>2025–2027</dd></div><div><dt>Estudantes</dt><dd>2 de graduação, 2 de mestrado e 2 de doutorado</dd></div><div class="proj-res"><dt>Resultados</dt><dd>Startup PathoVision, em fase de ideia e validação, com apoio do Catalisa ICT e do StartUFPI.</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Microambiente tumoral no câncer de mama</span>
+                    <span class="proj-coord">Prof. Flávio Araújo</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Segmentação de Células em Imagens MIBI do Microambiente Tumoral no Câncer de Mama</p>
+                  <p>Modelos de aprendizado profundo para segmentar células em imagens MIBI (Multiplexed Ion Beam Imaging) de câncer de mama triplo negativo e apoiar a análise do microambiente tumoral. O trabalho parte de bases públicas, como a de Keren et al. (2018), e busca modelos robustos à variabilidade das amostras.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI</dd></div><div><dt>Período</dt><dd>2025–atual</dd></div><div><dt>Estudantes</dt><dd>2 de graduação, 1 de mestrado e 1 de doutorado</dd></div><div class="proj-res"><dt>Resultados</dt><dd>Artigos sobre o tema no SBCAS 2025 (classificação hierárquica de células com imagens MIBI) e SBCAS 2026 (seleção de canais para segmentação com U-Net).</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Doenças gastrointestinais</span>
+                    <span class="proj-coord">Prof. Flávio Araújo</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Aplicação de Redes Neurais Convolucionais para Classificação de Doenças Gastrointestinais em Bancos de Dados Desbalanceados</p>
+                  <p>Classificação automática de imagens endoscópicas com redes neurais convolucionais, usando a base GastroVision, com cerca de 8.000 imagens em 27 classes. Para lidar com o desbalanceamento entre classes, o projeto prevê técnicas de aumento de dados e redes generativas (GANs), além de ferramentas de interpretabilidade, como Grad-CAM e SHAP.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI</dd></div><div><dt>Período</dt><dd>2025–atual</dd></div><div><dt>Estudantes</dt><dd>2 de graduação, 1 de mestrado e 1 de doutorado</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Detecção de bacilos da tuberculose <span class="proj-star">Destaque</span></span>
+                    <span class="proj-coord">Prof. Dr. Antonio Oseas</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Robustez e Generalização de Modelos de Visão Computacional para Detecção de Bacilos em Diferentes Condições de Aquisição de Imagens de Baciloscopia</p>
+                  <p>Robustez e generalização de modelos de visão computacional para detectar bacilos da tuberculose em imagens de baciloscopia obtidas em diferentes condições.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI (PBIC, Edital 006/2026)</dd></div><div class="proj-res"><dt>Resultados</dt><dd>Em trabalhos anteriores sobre tuberculose, o grupo registrou no INPI a plataforma TbKoch e a TBKoch API (2025).</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Patologias respiratórias em imagens médicas <span class="proj-star">Destaque</span></span>
+                    <span class="proj-coord">Prof. Dr. José Denes Lima Araújo</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Inteligência Artificial Aplicada à Detecção e Diagnóstico Automático de Patologias Respiratórias em Imagens Médicas</p>
+                  <p>Métodos de processamento de imagens e inteligência artificial para detecção e diagnóstico automático de patologias respiratórias.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI (PBIC)</dd></div><div><dt>Período</dt><dd>Dez. 2026 – dez. 2027</dd></div></dl>
+                </details>
+              </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="agro" class="area area-alt" aria-labelledby="area-agro">
+      <div class="container area-grid">
+        <div class="area-side">
+          <span class="area-index">02</span>
+          <h2 id="area-agro" class="area-name">Agro e produção animal</h2>
+          <p class="area-desc">Visão computacional e aprendizado de máquina para a produção animal e agrícola: estimativa de peso, sanidade, sexagem e manejo de rebanhos e culturas.</p>
+          <p class="area-count"><strong>5</strong> projetos em andamento</p>
+        </div>
+        <ul class="proj-list reveal">
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">PredPeso</span>
+                    <span class="proj-coord">Prof. Flávio Araújo, Prof. Romuere Silva e Prof. Dr. Antonio Oseas</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">PredPeso: Sistema Inteligente de Monitoramento e Predição de Peso para Ovinos e Caprinos utilizando Visão Computacional</p>
+                  <p>Sistema de monitoramento contínuo e predição do peso de ovinos e caprinos com visão computacional e inteligência artificial. A estimativa não invasiva do peso apoia o manejo, a alimentação e a saúde dos animais, com redução de custos para o produtor.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI/FINEP (Tecnova III)</dd></div><div><dt>Período</dt><dd>2025–2027</dd></div><div><dt>Estudantes</dt><dd>6 de graduação, 4 de mestrado e 2 de doutorado</dd></div><div class="proj-res"><dt>Resultados</dt><dd>Aplicativo PredPeso publicado no Google Play, que estima o peso a partir de medidas corporais e funciona offline. No Tecnova III, a solução está sendo ampliada para estimar o peso por imagens. A startup IAGRO Solutions recebeu apoio do Tecnova III para esse desenvolvimento.</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">OviSys <span class="proj-star">Destaque</span></span>
+                    <span class="proj-coord">Prof. Flávio Araújo, Prof. Romuere Silva e Prof. Dr. Antonio Oseas</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">OviSys – Sistema baseado em inteligência computacional para gestão, seleção e rastreabilidade em rebanhos ovinos e caprinos</p>
+                  <p>Sistema de gestão, seleção e rastreabilidade de rebanhos ovinos e caprinos. Integra o FAMACHApp, que monitora a anemia causada por parasitas e indica os animais que precisam de vermifugação, e o PredPeso, que automatiza a pesagem periódica a partir de imagens, reunindo o histórico de peso e sanidade de cada animal.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>CNPq (RHAE)</dd></div><div><dt>Período</dt><dd>2025–atual</dd></div><div><dt>Estudantes</dt><dd>4 de graduação, 2 de mestrado e 1 de doutorado</dd></div><div class="proj-res"><dt>Resultados</dt><dd>Plataforma em desenvolvimento com o nome RumiSys, com apoio do RHAE (CNPq) à startup IAGRO Solutions. O FAMACHApp, integrado ao sistema, está publicado no Google Play.</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Sexo e peso de galinhas-d&#x27;angola <span class="proj-star">Destaque</span></span>
+                    <span class="proj-coord">Profª. Dra. Alcilene Dalília, Prof. Romuere Silva, Prof. Flávio Araújo e Prof. Dr. Antonio Oseas</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Previsão do Sexo e Peso de Galinhas a partir das Medidas Corporais: Aplicações no Manejo Avícola</p>
+                  <p>Modelo preditivo baseado em aprendizado de máquina para identificar o sexo e estimar o peso de galinhas-d&#x27;angola a partir de medidas corporais, com o objetivo de otimizar o manejo avícola e a eficiência da produção.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI</dd></div><div><dt>Período</dt><dd>2025–atual</dd></div><div><dt>Estudantes</dt><dd>1 de graduação, 1 de mestrado e 1 de doutorado</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Segmentação de ovinos e caprinos</span>
+                    <span class="proj-coord">Prof. Romuere Silva</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Métodos de segmentação de ovinos e caprinos em imagens com U-Net combinada a Vision Transformers e adaptação de baixo posto (LoRA), buscando precisão com menor custo de treinamento e armazenamento, para uso em ambientes rurais com recursos computacionais limitados.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI</dd></div><div><dt>Período</dt><dd>2025–atual</dd></div><div><dt>Estudantes</dt><dd>2 de graduação, 1 de mestrado e 1 de doutorado</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Manejo agrícola da cultura do caju</span>
+                    <span class="proj-coord">Profª. Dra. Alcilene Dalília</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Aplicação de tecnologia da informação no suporte ao manejo agrícola da cultura do caju.</p>
+                </details>
+              </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="imagens" class="area" aria-labelledby="area-imagens">
+      <div class="container area-grid">
+        <div class="area-side">
+          <span class="area-index">03</span>
+          <h2 id="area-imagens" class="area-name">Visão computacional e deep learning</h2>
+          <p class="area-desc">Modelos de aprendizado profundo e metodologias de análise de imagens que servem a diferentes domínios.</p>
+          <p class="area-count"><strong>2</strong> projetos em andamento</p>
+        </div>
+        <ul class="proj-list reveal">
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Generalização de modelos de deep learning</span>
+                    <span class="proj-coord">Prof. Flávio Araújo, Prof. Romuere Silva, Prof. Dr. Antonio Oseas e Profª. Dra. Alcilene Dalília</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Generalização de Modelos de Deep Learning para Análise de Imagens: Uma Abordagem Baseada em CNNs e Transformers com Aplicações Médicas e no Agronegócio</p>
+                  <p>Modelos baseados em redes neurais convolucionais, Transformers e abordagens híbridas, com estudo da sua capacidade de generalização entre domínios. Na saúde, abrange classificação, segmentação e recuperação de radiografias e imagens histopatológicas. No agronegócio, abrange diagnóstico sanitário animal e estimativa de parâmetros produtivos em campo, com atenção à execução em dispositivos de poucos recursos.</p>
+                  <dl class="proj-meta"><div><dt>Período</dt><dd>2026–atual</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Visão computacional para saúde e agronegócio</span>
+                    <span class="proj-coord">Prof. Dr. Antonio Oseas</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">Projeto Integrador em Visão Computacional e Aprendizado de Máquina para Problemas Multidomínio em Saúde e Agronegócio</p>
+                  <p>Projeto integrador que desenvolve metodologias de visão computacional e aprendizado de máquina para detecção, segmentação, classificação e análise de imagens na saúde e no agronegócio.</p>
+                </details>
+              </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sociedade" class="area area-alt" aria-labelledby="area-sociedade">
+      <div class="container area-grid">
+        <div class="area-side">
+          <span class="area-index">04</span>
+          <h2 id="area-sociedade" class="area-name">Tecnologia aplicada</h2>
+          <p class="area-desc">Plataformas digitais com inteligência artificial para esporte, segurança pública, saúde mental, inclusão e gestão de comunidades.</p>
+          <p class="area-count"><strong>5</strong> projetos em andamento</p>
+        </div>
+        <ul class="proj-list reveal">
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">IATrain</span>
+                    <span class="proj-coord">Prof. Romuere Silva</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p class="proj-full">IATrain – Plataforma inteligente para prescrição e acompanhamento de treinamentos esportivos</p>
+                  <p>Plataforma de inteligência artificial para prescrição personalizada de treinamentos de corrida, considerando o histórico, o desempenho e os objetivos de cada atleta.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>FAPEPI/FINEP (Tecnova III)</dd></div><div><dt>Período</dt><dd>2025–2027</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Visualização de dados de segurança pública</span>
+                    <span class="proj-coord">Prof. Dr. Antonio Oseas, Prof. Romuere Silva e Prof. Flávio Araújo</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Ferramentas de ciência de dados, inteligência artificial e visualização para estruturar e analisar dados de segurança pública, como os registrados pelas polícias Civil e Militar e pelo Corpo de Bombeiros, apoiando a identificação de tendências e o desenvolvimento de políticas públicas.</p>
+                  <dl class="proj-meta"><div><dt>Financiamento</dt><dd>Secretaria de Segurança Pública do Piauí</dd></div><div><dt>Período</dt><dd>2024–atual</dd></div><div><dt>Estudantes</dt><dd>3 de doutorado</dd></div></dl>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Apoio social para pessoas com depressão</span>
+                    <span class="proj-coord">Profª. Dra. Alcilene Dalília</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Plataforma digital de apoio social para indivíduos com depressão utilizando técnicas de machine learning.</p>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Assistência Digital ao Autismo</span>
+                    <span class="proj-coord">Profª. Dra. Alcilene Dalília</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Site informativo para orientação familiar e profissional.</p>
+                </details>
+              </li>
+              <li>
+                <details class="proj">
+                  <summary>
+                    <span class="proj-title">Gestão de associações quilombolas</span>
+                    <span class="proj-coord">Profª. Dra. Alcilene Dalília</span>
+                    <span class="proj-icon" aria-hidden="true"></span>
+                  </summary>
+                  <p>Desenvolvimento e avaliação técnica de um sistema web para gestão de associações quilombolas.</p>
+                </details>
+              </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="artigos" class="articles-sec" aria-labelledby="artigos-title">
+      <div class="container">
+        <h2 id="artigos-title" class="sub-title reveal">Artigos recentes</h2>
+        <p class="articles-lead reveal">Artigos publicados em 2025 e 2026 em periódicos e anais de eventos, com participação dos orientadores do PAVIC, conforme o Currículo Lattes de cada um. A lista completa de publicações está no Lattes, na página <a href="equipe.html">Equipe</a>.</p>
+        <div class="year-filter reveal" role="group" aria-label="Filtrar artigos por ano">
+          <span class="year-filter-label">Filtrar por ano</span>
+          <button type="button" class="year-btn" aria-pressed="true" data-year="all">Todos <span>27</span></button>
+          <button type="button" class="year-btn" aria-pressed="false" data-year="2026">2026 <span>15</span></button>
+          <button type="button" class="year-btn" aria-pressed="false" data-year="2025">2025 <span>12</span></button>
+        </div>
+        <div class="articles-group" data-year="2026">
+          <h3 class="articles-year reveal">2026 <span>15 artigos</span></h3>
+          <ol class="articles-list">
+          <li class="reveal">
+            <a href="https://doi.org/10.1016/j.bspc.2025.108531" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Biomedical Signal Processing and Control</span>
+              <span class="article-title">Multi-task deep learning for bacilli detection and counting in sputum smear microscopy</span>
+              <span class="article-authors">BRITO, V. C.; SALES DOS SANTOS, PATRICK RYAN; DINIZ, J. O. B.; OSEAS, ANTONIO</span>
+              <span class="article-doi">doi.org/10.1016/j.bspc.2025.108531</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.3390/bioengineering13050503" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Bioengineering</span>
+              <span class="article-title">Automatic Grade Classification in Prostate Histopathological Images Using EfficientNet and Ordinal Focal Loss</span>
+              <span class="article-authors">RODRIGUES, W. V. S. A. L.; ARAUJO, JOSE DENES LIMA; DINIZ, J. O. B.; CARVALHO, OSEAS</span>
+              <span class="article-doi">doi.org/10.3390/bioengineering13050503</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.1590/0103-8478cr20250267" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Ciência Rural</span>
+              <span class="article-title">Body weight prediction and genetic evaluation in sheep: a review</span>
+              <span class="article-authors">SILVA, L. R. G.; BARBOSA, B. L.; SILVA, R. R. V.; SARMENTO, J. L. R.</span>
+              <span class="article-doi">doi.org/10.1590/0103-8478cr20250267</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.47820/recima21.v7i3.7298" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · RECIMA21 – Revista Científica Multidisciplinar</span>
+              <span class="article-title">Políticas institucionais de inovação e empreendedorismo em ICTs: desenvolvimento do ecossistema de inovação regional baseado no modelo da tríplice hélice</span>
+              <span class="article-authors">MENDES COIMBRA, MARIA CLARA; DE SOUSA LUSTOSA, ANA BEATRIZ; DE SÁ URTIGA AITA, KEYLLA MARIA; MOURA DE MORAES, ALBEMERC; RODRIGUES VELOSO E SILVA, ROMUERE; FERREIRA MENDES VIEIRA, ELICIANA SELVINA</span>
+              <span class="article-doi">doi.org/10.47820/recima21.v7i3.7298</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2026.21491" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2026</span>
+              <span class="article-title">Optimizing Channel Selection for U-Net Segmentation in MIBI-TOF of Triple-Negative Breast Cancer</span>
+              <span class="article-authors">SOUSA, VICTOR GABRIEL PEREIRA DE; LUZ, DANIEL DE SOUSA; SOUSA, DANIEL RODRIGUES DE; ARAÚJO, FLÁVIO HENRIQUE DUARTE DE</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2026.21491</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2026.21594" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2026</span>
+              <span class="article-title">Integração do Contexto Clínico e Imagens de Raios-X do Tórax para Geração Automática de Laudos Radiológicos</span>
+              <span class="article-authors">BORGES, H. S.; VIEIRA, P. A.; ARAUJO, F. H. D.; CARVALHO FILHO, A. O.; SILVA, L. R. G.; SILVA, R. R. V.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2026.21594</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2026.21531" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2026</span>
+              <span class="article-title">EL-nnU-Net: Early Learning para Segmentação 3D do Hipocampo em Ressonância Magnética</span>
+              <span class="article-authors">SANTOS, PATRICK RYAN SALES DOS; ARAÚJO, JOSÉ DENES LIMA; CARVALHO FILHO, ANTONIO OSEAS DE</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2026.21531</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2026.20665" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2026</span>
+              <span class="article-title">Método Automático para classificação de Câncer de Próstata em WSIs utilizando EfficientNet, Ensemble e Modelagem de Perda Ordinal</span>
+              <span class="article-authors">RODRIGUES, W. V. S.; CARVALHO FILHO, A. O.; LUZ, A.; ARAÚJO, J. D. L.; DINIZ, J. O. B.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2026.20665</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas_estendido.2026.21634" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2026 (Anais Estendidos)</span>
+              <span class="article-title">CLARA: Um sistema Web para Consulta Local Automática de Recursos e Abastecimento</span>
+              <span class="article-authors">OLIVEIRA, JOÃO A. C.; CARVALHO, LEONARDO V. R.; SOUSA, MARIA CLARA B. DE; MIRANDA, INGRID HAVENA DE M. A.; LEAL, JOÃO MARCOS S. R.; FERNANDES, BRUNA KAREN C.; V. E SILVA, ROMUERE R.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas_estendido.2026.21634</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/eniac.2026.29513" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · ENIAC 2026</span>
+              <span class="article-title">Image-Based Weight Estimation of Sheep Using Multitask Convolutional Neural Networks</span>
+              <span class="article-authors">LUZ, A. I. M.; MARQUES, JÚLIO V. M.; ARAUJO, R. L.; SILVA, R. R. V.</span>
+              <span class="article-doi">doi.org/10.5753/eniac.2026.29513</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/eniac.2026.31476" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · ENIAC 2026</span>
+              <span class="article-title">Animal Monitoring Systems in Real-World Environments: A Literature Review of IoT and Computer Vision Technologies</span>
+              <span class="article-authors">SILVA, R. C. R.; ARAUJO, F. H. D.; MARQUES, JÚLIO V. M.; SILVA, R.R.V.</span>
+              <span class="article-doi">doi.org/10.5753/eniac.2026.31476</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/eniac.2026.31577" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · ENIAC 2026</span>
+              <span class="article-title">Pseudo-Box Target Sensitivity for Point-Supervised Cervical Cell Detection and Counting</span>
+              <span class="article-authors">SOUSA, J. C. R.; CARVALHO, K.; MIRANDA, J. A. L.; SILVA, R.R.V.</span>
+              <span class="article-doi">doi.org/10.5753/eniac.2026.31577</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/semish.2026.23390" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SEMISH 2026</span>
+              <span class="article-title">SD-CAF-Gate: Swin-DenseNet Cross-Attention Fusion with Adaptive Gate para Classificação de Doenças Gastrointestinais em Dataset Desbalanceado</span>
+              <span class="article-authors">CLARK, M. A. G.; NEVES, I. M. G.; MARQUES, JÚLIO V. M.; CARVALHO FILHO, A. O.; ARAUJO, FLAVIO. H. D.</span>
+              <span class="article-doi">doi.org/10.5753/semish.2026.23390</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/semish.2026.22195" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SEMISH 2026</span>
+              <span class="article-title">Classificação de Graus ISUP em Imagens Histopatológicas de Próstata utilizando EfficientNet e Aprendizado com Perda Ordinal Focal</span>
+              <span class="article-authors">RODRIGUES, W. V. S.; LUZ, A.; ARAÚJO, JOSÉ DENES L.; DINIZ, J. O. B.; DE CARVALHO FILHO, ANTONIO OSEAS</span>
+              <span class="article-doi">doi.org/10.5753/semish.2026.22195</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/semish.2026.23389" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SEMISH 2026</span>
+              <span class="article-title">Segmentação de Tumores com TransUNet</span>
+              <span class="article-authors">NEVES, I. M. G.; CLARK, M. A. G.; ARAÚJO, J. D. L.; CARVALHO FILHO, A. O.</span>
+              <span class="article-doi">doi.org/10.5753/semish.2026.23389</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          </ol>
+        </div>
+        <div class="articles-group" data-year="2025">
+          <h3 class="articles-year reveal">2025 <span>12 artigos</span></h3>
+          <ol class="articles-list">
+          <li class="reveal">
+            <a href="https://doi.org/10.1002/eng2.70329" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Engineering Reports</span>
+              <span class="article-title">Non-Invasive and Low-Cost Approach for Estimating Sheep Weight Using Computer Vision</span>
+              <span class="article-authors">MARQUES, JÚLIO V. M.; Santos, Willians S.; ARAÚJO, RAFAEL L.; SARMENTO, JOSE L. R.; SILVA, ROMUERE R. V.</span>
+              <span class="article-doi">doi.org/10.1002/eng2.70329</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.1590/1678-4162-13396" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Arquivo Brasileiro de Medicina Veterinária e Zootecnia</span>
+              <span class="article-title">Computer vision algorithm for the identification of free-range chickens</span>
+              <span class="article-authors">MOURA, J.S.; CARVALHO, D.A.; ALMEIDA, M.J.O.; SARMENTO, J.L.R.; SOUSA, F.C.B.; SILVA, R.R.V.; SILVA NETO, O.P.; SANTOS, N.P.S.</span>
+              <span class="article-doi">doi.org/10.1590/1678-4162-13396</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.1590/1678-4162-13464" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Arquivo Brasileiro de Medicina Veterinária e Zootecnia</span>
+              <span class="article-title">Tools to identify Canela-Preta chicken (Gallus gallus domesticus) breed by digital images</span>
+              <span class="article-authors">NOLÊTO, R.M.A.; NOLÊTO, C.O.; VELOSO, R.R.; CARVALHO, D.A.; FIGUEIREDO FILHO, L.A.S.; SOUSA, F.C.B.; SARMENTO, J.L.R.; SANTOS, N.P.S.</span>
+              <span class="article-doi">doi.org/10.1590/1678-4162-13464</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.34117/bjdv11n2-081" target="_blank" rel="noreferrer">
+              <span class="article-venue">Periódico · Brazilian Journal of Development</span>
+              <span class="article-title">Análise comparativa de modelos de classificação de áudio de colmeias de abelhas em dispositivos portáteis android com onnxruntime</span>
+              <span class="article-authors">SANTOS, IDELVAN RODRIGUES DOS; ARAÚJO, FLÁVIO HENRIQUE DUARTE DE; MAGALHÃES, DEBORAH MARIA VIEIRA</span>
+              <span class="article-doi">doi.org/10.34117/bjdv11n2-081</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.1109/SIBGRAPI67909.2025.11223404" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SIBGRAPI 2025</span>
+              <span class="article-title">U-Net + Transformer Encoder and Lora Adaptation for Rural Sheep Segmentation</span>
+              <span class="article-authors">MARQUES, JÚLIO V. M.; Santos, Willians S.; LUZ, ANTHONY I. M.; ARAÚJO, RAFAEL L.; DE SOUSA, ALCILENE D.; SARMENTO, JOSE L. R.; SILVA, ROMUERE R. V.</span>
+              <span class="article-doi">doi.org/10.1109/SIBGRAPI67909.2025.11223404</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.1109/SMC58881.2025.11342485" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · IEEE SMC 2025</span>
+              <span class="article-title">Efficient Cattle Tracking in Aerial Videos Using YOLO11n and Lightweight Algorithms</span>
+              <span class="article-authors">LEAL, ISMAEL; JHEYSON, ALLAN; BENJAMIN, MAURÍCIO; RABELO, RICARDO; VELOSO, ROMUERE</span>
+              <span class="article-doi">doi.org/10.1109/SMC58881.2025.11342485</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2025.7290" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2025</span>
+              <span class="article-title">Classificação Hierárquica de Células de Câncer de Mama Usando Imagens MIBI e Aprendizado de Máquina</span>
+              <span class="article-authors">LUZ, DANIEL DE SOUSA; MATHEW, MANO JOSEPH; LIMA, THIAGO JOSÉ BARBOSA; Veloso e Silva, Romuere Rodrigues; CARVALHO FILHO, ANTONIO OSEAS DE; ARAÚJO, FLÁVIO HENRIQUE DUARTE DE</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2025.7290</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2025.7694" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2025</span>
+              <span class="article-title">Detecção Automática do Glaucoma em Imagens Retinianas Utilizando Redes Neurais Convolucionais</span>
+              <span class="article-authors">GOMES, JEANDERSON DE SOUSA; BRITO, LUIS EDUARDO SILVA; DALÍLIA, ALCILENE; VELOSO, ROMUERE RODRIGUES; CARVALHO, ANTÔNIO OSEAS DE; ARAUJO, FLAVIO H. D.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2025.7694</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2025.7650" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2025</span>
+              <span class="article-title">Detecção Automática de Macrófagos em Esfregaço de Medula Óssea Canina com Deep Learning</span>
+              <span class="article-authors">ARAÚJO, RAFAEL LUZ; DIAS, VIVIANE B. L.; BORGES, ARMANDO LUZ; SOUZA, LUCAS B. M. DE; DIAS, KAWAN SOUSA; SÁTIRO, CLARA E. S.; GONÇALVES, CLÉSIO DE A.; PACHECO, ANA C. L.; V. E SILVA, ROMUERE R.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2025.7650</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2025.7695" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2025</span>
+              <span class="article-title">Machine Learning no Diagnóstico Parasitológico Direto de Leishmaniose Visceral: Uma Revisão</span>
+              <span class="article-authors">DIAS, VIVIANE B. L.; SÁTIRO, CLARA E. S.; BORGES, ARMANDO L.; DIAS, KAWAN S.; ARAÚJO, RAFAEL L.; SOUZA, LUCAS B. M. DE; GONÇALVES, CLÉSIO DE A.; PACHECO, ANA CAROLINA L.; V. E SILVA, ROMUERE R.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2025.7695</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/sbcas.2025.7908" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SBCAS 2025</span>
+              <span class="article-title">Sistema WEB para Diagnóstico Automatizado por Imagem com Suporte a Diferentes Modelos de Classificação Microscópica</span>
+              <span class="article-authors">SOUZA, LUCAS B. M. DE; DIAS, KAWAN S.; BORGES, ARMANDO L.; DIAS, VIVIANE B. L.; GONÇALVES, CLÉSIO DE A.; ARAÚJO, RAFAEL L.; SÁTIRO, CLARA E. S.; PACHECO, ANA CAROLINA L.; V. E SILVA, ROMUERE R.</span>
+              <span class="article-doi">doi.org/10.5753/sbcas.2025.7908</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="https://doi.org/10.5753/semish.2025.8507" target="_blank" rel="noreferrer">
+              <span class="article-venue">Anais · SEMISH 2025</span>
+              <span class="article-title">Análise Comparativa de Modelos de Detecção para Identificação de Ovelhas em Ambientes Naturais</span>
+              <span class="article-authors">SANTOS NETO, JOÃO DOS; MARQUES, JÚLIO VITOR MONTEIRO; SARMENTO, JOSE LINDENBERG ROCHA; Veloso e Silva, Romuere Rodrigues</span>
+              <span class="article-doi">doi.org/10.5753/semish.2025.8507</span>
+              <span class="article-go"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7"/></svg></span>
+            </a>
+          </li>
+          </ol>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="index.html" aria-label="PAVIC — página inicial">
+        <img src="assets/pavic-icon.svg" alt="" width="22" height="22">
+        <span>PAVIC</span>
+      </a>
+      <nav class="footer-social" aria-label="PAVIC nas redes">
+        <a href="https://www.instagram.com/pavic.ufpi/" target="_blank" rel="noreferrer" aria-label="Instagram do PAVIC"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" class="dot"/></svg><span>Instagram</span></a>
+        <a href="https://github.com/pavic-ufpi" target="_blank" rel="noreferrer" aria-label="GitHub do PAVIC"><svg viewBox="0 0 24 24" aria-hidden="true" class="gh"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span>GitHub</span></a>
+      </nav>
+      <div class="footer-meta">
+        <p class="footer-info">© <span id="current-year"></span> PAVIC · UFPI</p>
+        <p class="footer-credit">Desenvolvido por Emilly Sátiro</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
