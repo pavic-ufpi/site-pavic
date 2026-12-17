@@ -4116,3 +4116,49 @@ body::after {
   .lab-stats{grid-template-columns:1fr}
   .lab-stats>div+div{border-left:0;border-top:1px solid rgba(14,15,15,.08)}
 }
+
+/* Crédito do rodapé */
+.footer-credit a{color:#9ad1ce;font-weight:600;text-decoration:underline;text-decoration-color:rgba(154,209,206,.45);text-underline-offset:3px;transition:color .2s,text-decoration-color .2s}
+.footer-credit a:hover,.footer-credit a:focus-visible{color:#fff;text-decoration-color:#fff}
+
+/* ---------- Ajustes de responsividade ---------- */
+/* Texto justificado abre buracos entre as palavras em telas estreitas */
+@media (max-width:700px){
+  .prof-bio,.prof-temas,.projetos .slide-desc,.lab-lead{text-align:left;-webkit-hyphens:manual;hyphens:manual}
+  /* Rótulos pequenos ficam legíveis no celular */
+  .slide-meta dt,.slide-meta.place-bar dt,.place-bar dt,.proj-star,.startup-stage,.lab-stats dd strong{font-size:.72rem}
+}
+/* Área de toque maior nos links de texto, sem mudar o layout */
+@media (pointer:coarse){
+  .text-link,.brand,.footer-brand{position:relative}
+  .text-link::after,.brand::after,.footer-brand::after{content:"";position:absolute;inset:-9px -6px}
+}
+
+/* ---------- Da pesquisa para o mercado: cards com foto ---------- */
+.venture-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(32px,4vw,52px)}
+.venture-card{display:flex}
+.venture-card.reveal{transition-delay:calc(var(--d) * 90ms)}
+.venture-card-link{display:flex;flex:1;flex-direction:column;background:#f8f8f6;color:inherit;text-decoration:none;transition:transform .26s ease,box-shadow .26s ease}
+.venture-card-link:hover,.venture-card-link:focus-visible{transform:translateY(-6px);box-shadow:0 26px 50px rgba(0,20,20,.35)}
+.venture-card-link:focus-visible{outline:2px solid #9ad1ce;outline-offset:3px}
+.venture-card-media{position:relative;aspect-ratio:4/3;margin:0;overflow:hidden;background:var(--teal-900)}
+.venture-card-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.venture-card-link:hover .venture-card-media img{transform:scale(1.04)}
+.venture-card:nth-child(3) .venture-card-media img{object-position:50% 30%}
+.venture-card-tag{position:absolute;left:12px;bottom:12px;padding:5px 10px;background:rgba(255,255,255,.92);color:var(--ink);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.venture-card-num{position:absolute;top:12px;right:12px;padding:4px 8px;background:rgba(2,44,46,.72);color:#fff;font-size:.78rem;font-weight:600;letter-spacing:.14em}
+.venture-card-body{display:flex;flex:1;flex-direction:column;padding:24px 22px 22px}
+.venture-card-body h3{margin:0 0 12px;color:var(--ink);font-size:1.22rem;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+.venture-card-body p{margin:0;color:#4d5555;font-size:.95rem;line-height:1.6}
+.venture-card-body .venture-card-meta{margin-top:auto;padding-top:18px;color:var(--teal-700);font-size:.72rem;font-weight:600;letter-spacing:.1em;line-height:1.4;text-transform:uppercase}
+@media (max-width:900px){
+  .venture-grid{grid-template-columns:1fr;max-width:560px}
+}
+@media (max-width:560px){
+  .venture-card-body{padding:20px 18px 18px}
+  .venture-card-tag{font-size:.72rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .venture-card-link,.venture-card-media img{transition:none}
+  .venture-card-link:hover,.venture-card-link:hover .venture-card-media img{transform:none}
+}
