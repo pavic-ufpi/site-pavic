@@ -4162,3 +4162,6 @@ body::after {
   .venture-card-link,.venture-card-media img{transition:none}
   .venture-card-link:hover,.venture-card-link:hover .venture-card-media img{transform:none}
 }
+
+/* Reserva o espaço da foto antes de carregar, para os links abrirem no lugar certo */
+@media (max-width:820px){.prof-photo{width:100%}}
